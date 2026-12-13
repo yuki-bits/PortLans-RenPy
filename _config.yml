@@ -1,0 +1,7 @@
+title: PortLans Ren'Py
+description: Base de conhecimento para ports de jogos Ren'Py em portáteis Linux ARM64.
+url: https://yuki-bits.github.io
+baseurl: /PortLans-RenPy
+markdown: kramdown
+include:
+  - _modelos

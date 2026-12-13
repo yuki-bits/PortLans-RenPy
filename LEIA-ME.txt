@@ -1,4 +1,4 @@
-PORTLANS RENPY - documentacao de port - versao 1.0
+PORTLANS RENPY - documentacao de port - versao 2.0
 
 Material pratico para fazer um jogo Ren'Py rodar em portateis Linux ARM64
 (R36S/ArkOS/dArkOS, Anbernic/Knulli, PortMaster), a partir da sua propria
@@ -7,13 +7,24 @@ copia do jogo.
 Aqui nao existe nome de jogo: e so o estudo da engine, do runtime e do
 launcher. O jogo aparece como "o jogo".
 
+SITE
+  https://yuki-bits.github.io/PortLans-RenPy/
+
 PASTAS
-  docs/00 a docs/11 ..... guia completo: estrutura, versoes, runtime,
-                          launcher, video, controles, save, otimizacoes,
-                          loading/fontes, diagnostico, checklist e um
-                          estudo de caso real de runtime 8.5.x.
+  docs/00 a docs/14 ..... guia completo: como o Ren'Py funciona, versoes e
+                          runtime, estrutura do port, launcher, video,
+                          controles, save, otimizacoes para 1 GB, loading e
+                          fontes, diagnostico, checklist, estudo de caso
+                          8.5.x, tutorial passo a passo, FAQ e creditos.
   _modelos/ ............. launcher, port.json, gameinfo.xml e game.ini
                           prontos para copiar e adaptar.
+
+ARQUIVOS DA RAIZ
+  README.md ............. visao geral e indice
+  COMPATIBILIDADE.md .... matriz por aparelho/CFW e status por engine
+  CHANGELOG.md .......... historico da documentacao
+  AGRADECIMENTOS.md ..... creditos e licencas
+  LICENSE ............... MIT (documentacao e modelos)
 
 REGRA DE OURO
   O jogo e da engine. Nao reescreva o jogo.
@@ -22,13 +33,14 @@ REGRA DE OURO
 
 ANTES DE TUDO
   1) Leia game/script_version.txt.
-  2) Escolha um runtime com a mesma versao de Python.
+  2) Escolha um runtime com a mesma versao de engine/Python.
   3) Monte a pasta do port e rode no aparelho.
   4) Se falhar, leia o log e siga docs/09.
+  5) Primeira vez? Siga docs/12 (tutorial passo a passo).
 
 USO PESSOAL
   O port e feito a partir da sua copia do jogo. Nao distribua o jogo.
   Nao envie ao PortMaster sem permissao do autor.
 
 POR ONDE COMECAR
-  README.md -> docs/00-LEIA-PRIMEIRO.md -> docs/01 e docs/02.
+  README.md -> docs/00-LEIA-PRIMEIRO.md -> docs/12-tutorial-passo-a-passo.md.
