@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Jogo.sh</path>
+    <name>Jogo</name>
+    <desc>Port Ren'Py para handheld Linux ARM64.</desc>
+  </game>
+</gameList>

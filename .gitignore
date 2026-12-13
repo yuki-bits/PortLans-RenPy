@@ -1,0 +1,15 @@
+# Jogos e assets não entram no repositório
+game/
+*.rpa
+*.rpyc
+*.rpyb
+*.rpymc
+*.squashfs
+*.zip
+*.apk
+*.obb
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

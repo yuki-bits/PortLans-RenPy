@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "name": "jogo.zip",
+  "items": [
+    "Jogo.sh",
+    "jogo"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Jogo",
+    "porter": [
+      "Yuki Bits"
+    ],
+    "desc": "Port Ren'Py para handheld Linux ARM64.",
+    "runtime": [
+      "renpy_8.3.4.squashfs"
+    ],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}
